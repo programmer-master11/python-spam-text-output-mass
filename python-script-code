@@ -1,0 +1,43 @@
+import multiprocessing
+word = '9911991991999919101010101010110101010101011010110120705983040923859028709 7409 3050 75903 4093288750970693709234792837490238905760923809'
+character = 'deve19010101010101bt19919991991991910101010185979837429837589723 8792873897589237598749 3275087304952638497239874982375982378927895'
+code = 'systen9129929198328382919938387372828326482789328749100183749837894 98579837498374892748937489723579837597498127983129847892759827398724'
+for character in word:
+    print(character)
+    print(word)
+    for character in word:
+        print(word)
+        print(character)
+        for character in word:
+                print(character)
+                print(word)
+                print(word)
+                for character in word:
+                    print(word)
+                    for character in word:
+                        print(code)
+                        print(code)
+                    print(character)
+                    for character in word:
+                        print(code)
+                        print(code)
+                        print(code)
+                        print(word)
+                        print(word)
+                        print(word)
+                        print(code)
+                        print(code)
+                        print(code)
+                        print(word)
+                        print(word)
+                        print(word)
+                        print(code)
+                        print(code)
+                        print(word)
+                        print(word)
+                        print(word)
+                        print(code)
+                        print(code)
+word = '99119900000000000000000010101011010101010101010101101010112011010110111010128374902389057609101102380979831298478927798312984789277983129847892779831298478927'
+character = 'dev lopneb1010101010110101010101100101010101011010101011011100101101291010101010101010101010101010101010101011010101084789277983129847892779831298478927'
+code = 'systen9129929198328 829199383873 28283264827893287498374983789479857983749837489274101010110478927798312984789277983129847892779831298478927847892759827398724'
